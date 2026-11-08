@@ -18,34 +18,34 @@
   <g transform="translate(0 -76)">
   <text x="62" y="119" class="section" fill="#24292f">Public / private</text>
   <g>
-    <path d="M 162 211 L 162.000 139.000 A 72 72 0 0 1 232.858 198.225 Z" fill="#2fb8a6"/>
-    <path d="M 162 211 L 232.858 198.225 A 72 72 0 1 1 162.000 139.000 Z" fill="#7c3aed"/>
+    <path d="M 162 211 L 162.000 139.000 A 72 72 0 0 1 232.770 197.749 Z" fill="#2fb8a6"/>
+    <path d="M 162 211 L 232.770 197.749 A 72 72 0 1 1 162.000 139.000 Z" fill="#7c3aed"/>
     <circle cx="162" cy="211" r="42" fill="#ffffff" stroke="#d0d7de"/>
-    <text x="162" y="207" text-anchor="middle" class="centerBig" fill="#24292f">16.9k</text>
+    <text x="162" y="207" text-anchor="middle" class="centerBig" fill="#24292f">17.0k</text>
     <text x="162" y="226" text-anchor="middle" class="centerSmall" fill="#57606a">commits</text>
   </g>
   
     <g transform="translate(276 170)">
       <rect x="0" y="-10" width="10" height="10" rx="2" fill="#7c3aed"/>
       <text x="18" y="-8" class="body" fill="#24292f">Private</text>
-      <text x="18" y="10" class="muted" fill="#57606a">13,154 / 77.8%</text>
+      <text x="18" y="10" class="muted" fill="#57606a">13,243 / 77.9%</text>
     </g>
   
     <g transform="translate(276 222)">
       <rect x="0" y="-10" width="10" height="10" rx="2" fill="#2fb8a6"/>
       <text x="18" y="-8" class="body" fill="#24292f">Public</text>
-      <text x="18" y="10" class="muted" fill="#57606a">3,745 / 22.2%</text>
+      <text x="18" y="10" class="muted" fill="#57606a">3,747 / 22.1%</text>
     </g>
   <text x="536" y="119" class="section" fill="#24292f">Language mix</text>
   <g>
-    <path d="M 632 211 L 632.000 139.000 A 72 72 0 0 1 690.972 252.307 Z" fill="#636c76"/>
-    <path d="M 632 211 L 690.972 252.307 A 72 72 0 0 1 629.936 282.970 Z" fill="#00add8"/>
-    <path d="M 632 211 L 629.936 282.970 A 72 72 0 0 1 584.705 265.288 Z" fill="#000080"/>
-    <path d="M 632 211 L 584.705 265.288 A 72 72 0 0 1 561.797 226.987 Z" fill="#f1e05a"/>
-    <path d="M 632 211 L 561.797 226.987 A 72 72 0 0 1 563.598 188.524 Z" fill="#3572a5"/>
-    <path d="M 632 211 L 563.598 188.524 A 72 72 0 0 1 580.708 160.472 Z" fill="#f05138"/>
-    <path d="M 632 211 L 580.708 160.472 A 72 72 0 0 1 597.758 147.664 Z" fill="#3178c6"/>
-    <path d="M 632 211 L 597.758 147.664 A 72 72 0 0 1 632.000 139.000 Z" fill="#8b5cf6"/>
+    <path d="M 632 211 L 632.000 139.000 A 72 72 0 0 1 698.010 239.752 Z" fill="#636c76"/>
+    <path d="M 632 211 L 698.010 239.752 A 72 72 0 0 1 621.420 282.218 Z" fill="#00add8"/>
+    <path d="M 632 211 L 621.420 282.218 A 72 72 0 0 1 581.758 262.573 Z" fill="#000080"/>
+    <path d="M 632 211 L 581.758 262.573 A 72 72 0 0 1 561.761 226.826 Z" fill="#f1e05a"/>
+    <path d="M 632 211 L 561.761 226.826 A 72 72 0 0 1 563.243 189.635 Z" fill="#3572a5"/>
+    <path d="M 632 211 L 563.243 189.635 A 72 72 0 0 1 577.939 163.446 Z" fill="#f05138"/>
+    <path d="M 632 211 L 577.939 163.446 A 72 72 0 0 1 599.890 146.557 Z" fill="#3178c6"/>
+    <path d="M 632 211 L 599.890 146.557 A 72 72 0 0 1 632.000 139.000 Z" fill="#8b5cf6"/>
     <circle cx="632" cy="211" r="42" fill="#ffffff" stroke="#d0d7de"/>
     <text x="632" y="207" text-anchor="middle" class="centerBig" fill="#24292f">29</text>
     <text x="632" y="226" text-anchor="middle" class="centerSmall" fill="#57606a">languages</text>
@@ -54,42 +54,42 @@
     <g transform="translate(780 140)">
       <rect x="0" y="-8" width="9" height="9" rx="2" fill="#636c76"/>
       <text x="17" y="0" class="body" fill="#24292f">C</text>
-      <text x="132" y="0" text-anchor="end" class="muted" fill="#57606a">34.7%</text>
+      <text x="132" y="0" text-anchor="end" class="muted" fill="#57606a">31.5%</text>
     </g>
     <g transform="translate(780 160)">
       <rect x="0" y="-8" width="9" height="9" rx="2" fill="#00add8"/>
       <text x="17" y="0" class="body" fill="#24292f">Go</text>
-      <text x="132" y="0" text-anchor="end" class="muted" fill="#57606a">15.7%</text>
+      <text x="132" y="0" text-anchor="end" class="muted" fill="#57606a">20.8%</text>
     </g>
     <g transform="translate(780 180)">
       <rect x="0" y="-8" width="9" height="9" rx="2" fill="#000080"/>
       <text x="17" y="0" class="body" fill="#24292f">Lua</text>
-      <text x="132" y="0" text-anchor="end" class="muted" fill="#57606a">10.9%</text>
+      <text x="132" y="0" text-anchor="end" class="muted" fill="#57606a">9.9%</text>
     </g>
     <g transform="translate(780 200)">
       <rect x="0" y="-8" width="9" height="9" rx="2" fill="#f1e05a"/>
       <text x="17" y="0" class="body" fill="#24292f">JavaScript</text>
-      <text x="132" y="0" text-anchor="end" class="muted" fill="#57606a">10.0%</text>
+      <text x="132" y="0" text-anchor="end" class="muted" fill="#57606a">9.2%</text>
     </g>
     <g transform="translate(780 220)">
       <rect x="0" y="-8" width="9" height="9" rx="2" fill="#3572a5"/>
       <text x="17" y="0" class="body" fill="#24292f">Python</text>
-      <text x="132" y="0" text-anchor="end" class="muted" fill="#57606a">8.6%</text>
+      <text x="132" y="0" text-anchor="end" class="muted" fill="#57606a">8.3%</text>
     </g>
     <g transform="translate(780 240)">
       <rect x="0" y="-8" width="9" height="9" rx="2" fill="#f05138"/>
       <text x="17" y="0" class="body" fill="#24292f">Swift</text>
-      <text x="132" y="0" text-anchor="end" class="muted" fill="#57606a">7.3%</text>
+      <text x="132" y="0" text-anchor="end" class="muted" fill="#57606a">6.7%</text>
     </g>
     <g transform="translate(780 260)">
       <rect x="0" y="-8" width="9" height="9" rx="2" fill="#3178c6"/>
       <text x="17" y="0" class="body" fill="#24292f">TypeScript</text>
-      <text x="132" y="0" text-anchor="end" class="muted" fill="#57606a">4.7%</text>
+      <text x="132" y="0" text-anchor="end" class="muted" fill="#57606a">6.2%</text>
     </g>
     <g transform="translate(780 280)">
       <rect x="0" y="-8" width="9" height="9" rx="2" fill="#8b5cf6"/>
       <text x="17" y="0" class="body" fill="#24292f">Other</text>
-      <text x="132" y="0" text-anchor="end" class="muted" fill="#57606a">7.9%</text>
+      <text x="132" y="0" text-anchor="end" class="muted" fill="#57606a">7.4%</text>
     </g>
   </g>
 </svg>
